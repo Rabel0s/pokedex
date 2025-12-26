@@ -1,0 +1,244 @@
+html, body {
+    margin: 0;
+}
+h1 {
+    text-align: center;
+    color: beige;
+}
+
+h2 {
+    text-align: center;
+    color: aliceblue;
+}
+
+body {
+    background-color: darkblue;
+}
+
+#busca {
+    display: block;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(48, 48, 48);
+    border-radius: 5px;
+    border: solid 1px black;
+    color: aliceblue;
+}
+
+#busca:active {
+    transform: scale(1.1);
+}
+
+.pokedex {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+p {
+    text-align: center;
+    color: aliceblue;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    padding: auto;
+}
+
+li {
+    margin-right: auto;
+}
+
+h3 {
+    color: rgb(136, 175, 214);
+}
+
+#botao {
+    display: block;
+    background-color: rgb(59, 51, 126);
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 10px;
+    width: 100px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+#botao:hover {
+    background-color: rgb(139, 132, 204);
+}
+
+#botao:active {
+    transform: translateY(2px);
+}
+
+.card {
+    text-align: center;
+    margin: auto;
+    background-color: rgb(204, 18, 18);
+    width: 35vw;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: antiquewhite;
+}
+
+.hover:hover {
+    transform: scale(1.05);
+}
+.hover img {
+    width: 110px;
+}
+
+
+.escondido {
+    display: none;
+}
+
+#inf {
+    display: grid;
+    grid-template-areas:
+    "t t"
+    "evolucao evolucao" 
+    "habilidades tipos"
+    "inf inf"
+    "texto texto"
+    "moves moves"
+    ;
+}
+
+#lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+    background-color: rgba(104, 103, 103, 0.856);
+    border-radius: 20px;
+    border: solid 1px black;
+}
+
+#divHab {
+    grid-area: habilidades;
+    margin-right: auto;
+}
+
+#divMoves {
+    grid-area: moves;
+    display: flex;
+    flex-direction: column;
+    margin-left:auto;
+    margin-right: auto;
+}
+
+#textoGeral {
+    margin: 20px;
+    grid-area: texto;
+}
+
+#type {
+    margin-right: auto;
+    grid-area: tipos;
+}
+
+#litype {
+    padding: 1px;
+}
+
+#tevl {
+    grid-area: t;
+}
+
+#levl {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    grid-area: evolucao;
+    row-gap: 10px;
+} 
+
+.evlele {
+    border-radius: 5px;
+    border: solid 1px rgb(162, 203, 240);
+    background-color: rgb(216, 75, 75);
+}
+
+.evlele:hover {
+    background-color: rgb(235, 57, 57);
+    cursor: pointer;
+}
+
+#informacoes {
+    /*background-color: rgb(104, 148, 151);*/
+    background-color: rgb(52, 97, 46);
+    grid-area: inf;
+    border: 1px solid aliceblue;
+    border-radius: 10px;
+    margin: 15px 20px;
+    display: grid;
+    grid-template-areas: 
+    "pontos curiosidades curiosidades";
+    gap: 25px;
+    align-items: center;
+}
+
+#altura, #peso, #eggGroup {
+    margin-top: -10px;
+}
+
+#divAltura, #divPeso, #divEggGroup {
+    display: flex;
+    flex-direction: column;
+    justify-items: start;
+}
+
+#divAltura {
+    grid-area: a;
+}
+
+#divPeso {
+    grid-area: p;
+}
+
+#divEggGroup {
+    grid-area: egg;
+}
+
+h4 {
+    color: rgb(84, 172, 179);
+}
+
+#outros {
+    margin-left: auto;
+    margin-right: auto;
+    grid-area: curiosidades;
+    column-gap: 30px;
+    display: grid;
+    grid-template-areas: 
+    "a p"
+    "egg egg";
+}
+
+#points {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    grid-area: pontos;
+}
+
+@media (max-width: 850px) {
+  .card {
+    width: 65vw;
+  }
+}
+
+@media (min-width: 351px) and (max-width: 470px){
+  .card {
+    width: 85vw;
+  }
+}
+
+@media (max-width: 350px) {
+  .card {
+    width: 95vw;
+  }
+}
